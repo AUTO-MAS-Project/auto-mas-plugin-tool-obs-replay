@@ -1,0 +1,25 @@
+{
+  "schema": "auto-mas.plugin-services/v1",
+  "provider": {
+    "id": "obs_replay",
+    "package": "auto_mas_obs_replay",
+    "import": "auto_mas_obs_replay",
+    "class": "ObsReplayPlugin",
+    "module": "auto_mas_obs_replay.plugin"
+  },
+  "services": [
+    {
+      "service": "obs.save_replay",
+      "method": "save_replay",
+      "protocol": "ObsSaveReplayCall",
+      "async": true,
+      "overload": false,
+      "signature": [
+        "async def __call__(self) -> ReplayResult | None: ..."
+      ],
+      "line": 238,
+      "doc": ""
+    }
+  ],
+  "warnings": []
+}
