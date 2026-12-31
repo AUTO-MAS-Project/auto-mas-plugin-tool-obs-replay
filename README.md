@@ -68,3 +68,8 @@
 ## 图标来源
 
 插件图标取自 [OBS Studio](https://github.com/obsproject/obs-studio) Windows 客户端的应用图标。OBS Studio 标识归 OBS Project 所有。本插件由 AUTO-MAS 社区维护。
+
+## 维护更新日志
+
+用户可见改动请新增一个 [`changelog.d/` 碎片](changelog.d/README.md)，日常 PR 不改版本号和根日志。
+发版 PR 由维护者标记 `release` 后按现有版本约定运行 `python scripts/changelog.py collect`；标签本身不发布版本。
